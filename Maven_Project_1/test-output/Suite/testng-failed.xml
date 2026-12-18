@@ -17,7 +17,7 @@
         <methods>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="verifyAddToCart1"/>
+          <include name="verifyAddToCart"/>
         </methods>
       </class> <!-- test.ProductTest -->
     </classes>

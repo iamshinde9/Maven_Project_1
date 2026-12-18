@@ -9,10 +9,30 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Surefire suite</th></tr>
-<tr><td><a href="#t0">Surefire test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">5,073</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Surefire test</a></td><td class="num">8</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">18,780</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">test.LoginLogoutTest</td><td><a href="#m0">loginAndLogoutTest</a></td><td rowspan="1">1796908382124</td><td rowspan="1">1220</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">test.CartTest</td><td><a href="#m0">verifyProductQuantity</a></td><td rowspan="1">1797592602270</td><td rowspan="1">225</td></tr><tr class="failedodd"><td rowspan="1">test.ProductTest</td><td><a href="#m1">verifyAddToCart</a></td><td rowspan="1">1797592611593</td><td rowspan="1">233</td></tr><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">test.CartTest</td><td><a href="#m2">verifyCartContents</a></td><td rowspan="1">1797592600617</td><td rowspan="1">286</td></tr><tr class="passedeven"><td><a href="#m3">verifyRemoveProduct</a></td><td rowspan="1">1797592604300</td><td rowspan="1">814</td></tr><tr class="passedodd"><td rowspan="3">test.LoginTest</td><td><a href="#m4">verifyInvalidLogin</a></td><td rowspan="1">1797592606424</td><td rowspan="1">150</td></tr><tr class="passedodd"><td><a href="#m5">verifyLogout</a></td><td rowspan="1">1797592607666</td><td rowspan="1">794</td></tr><tr class="passedodd"><td><a href="#m6">verifyValidLogin</a></td><td rowspan="1">1797592609997</td><td rowspan="1">138</td></tr><tr class="passedeven"><td rowspan="3">test.ProductTest</td><td><a href="#m7">verifyProductDetails</a></td><td rowspan="1">1797592613082</td><td rowspan="1">711</td></tr><tr class="passedeven"><td><a href="#m8">verifyProductListing</a></td><td rowspan="1">1797592615043</td><td rowspan="1">236</td></tr><tr class="passedeven"><td><a href="#m9">verifyProductSorting</a></td><td rowspan="1">1797592616202</td><td rowspan="1">351</td></tr></tbody>
 </table>
-<h2>Surefire test</h2><h3 id="m0">test.LoginLogoutTest#loginAndLogoutTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Surefire test</h2><h3 id="m0">test.CartTest#verifyProductQuantity</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+	at java.base/java.util.Objects.checkIndex(Objects.java:365)
+	at java.base/java.util.ArrayList.get(ArrayList.java:428)
+	at test.CartTest.verifyProductQuantity(CartTest.java:55)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 30 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">test.ProductTest#verifyAddToCart</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Product was not added to cart expected [1] but found [0]
+	at test.ProductTest.verifyAddToCart(ProductTest.java:77)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 36 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">test.CartTest#verifyCartContents</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">test.CartTest#verifyRemoveProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">test.LoginTest#verifyInvalidLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">test.LoginTest#verifyLogout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">test.LoginTest#verifyValidLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">test.ProductTest#verifyProductDetails</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">test.ProductTest#verifyProductListing</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">test.ProductTest#verifyProductSorting</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

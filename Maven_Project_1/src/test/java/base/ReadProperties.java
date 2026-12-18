@@ -17,7 +17,7 @@ public class ReadProperties {
 
 			// Read config.properties file
 			FileInputStream fis = new FileInputStream(
-					"C:\\Users\\Welcome\\eclipse-workspace\\Maven_Project_1\\src\\test\\resources\\config.properties\\");
+					"C:\\Users\\Welcome\\git\\Maven_Project_1\\Maven_Project_1\\src\\test\\resources\\config.properties\\");
 
 			// Load properties file
 			prop.load(fis);

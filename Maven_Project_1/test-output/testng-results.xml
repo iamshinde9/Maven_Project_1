@@ -1,49 +1,220 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="8" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-17T16:14:13 IST" name="Default suite" finished-at="2026-12-17T16:14:40 IST" duration-ms="26567">
+  <suite started-at="2026-12-18T16:38:03 IST" name="Suite" finished-at="2026-12-18T16:38:31 IST" duration-ms="27876">
     <groups>
     </groups>
-    <test started-at="2026-12-17T16:14:13 IST" name="Default test" finished-at="2026-12-17T16:14:40 IST" duration-ms="26567">
-      <class name="test.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:13 IST" name="setup" finished-at="2026-12-17T16:14:36 IST" duration-ms="22284" status="PASS">
+    <test started-at="2026-12-18T16:38:03 IST" name="Ecommerce Tests" finished-at="2026-12-18T16:38:31 IST" duration-ms="27876">
+      <class name="test.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:19 IST" name="setup" finished-at="2026-12-18T16:38:21 IST" duration-ms="1681" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyInvalidLogin()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:36 IST" name="verifyInvalidLogin" finished-at="2026-12-17T16:14:36 IST" duration-ms="169" status="PASS">
+        <test-method signature="verifyAddToCart()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:21 IST" name="verifyAddToCart" finished-at="2026-12-18T16:38:21 IST" duration-ms="230" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Product was not added to cart expected [1] but found [0]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Product was not added to cart expected [1] but found [0]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1431)
+at org.testng.Assert.assertEquals(Assert.java:1395)
+at test.ProductTest.verifyAddToCart(ProductTest.java:77)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:21 IST" name="tearDown" finished-at="2026-12-18T16:38:21 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:21 IST" name="setup" finished-at="2026-12-18T16:38:23 IST" duration-ms="1063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductDetails()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:23 IST" name="verifyProductDetails" finished-at="2026-12-18T16:38:23 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:23 IST" name="tearDown" finished-at="2026-12-18T16:38:23 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:23 IST" name="setup" finished-at="2026-12-18T16:38:24 IST" duration-ms="1331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductListing()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:24 IST" name="verifyProductListing" finished-at="2026-12-18T16:38:24 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductListing -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:24 IST" name="tearDown" finished-at="2026-12-18T16:38:24 IST" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:24 IST" name="setup" finished-at="2026-12-18T16:38:26 IST" duration-ms="1437" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductSorting()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:26 IST" name="verifyProductSorting" finished-at="2026-12-18T16:38:26 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductSorting -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.ProductTest@10e31a9a]" started-at="2026-12-18T16:38:26 IST" name="tearDown" finished-at="2026-12-18T16:38:26 IST" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.ProductTest -->
+      <class name="test.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:26 IST" name="setup" finished-at="2026-12-18T16:38:28 IST" duration-ms="1329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyInvalidLogin()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:28 IST" name="verifyInvalidLogin" finished-at="2026-12-18T16:38:28 IST" duration-ms="133" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyInvalidLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:36 IST" name="tearDown" finished-at="2026-12-17T16:14:36 IST" duration-ms="95" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:28 IST" name="tearDown" finished-at="2026-12-18T16:38:28 IST" duration-ms="85" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:36 IST" name="setup" finished-at="2026-12-17T16:14:37 IST" duration-ms="980" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:28 IST" name="setup" finished-at="2026-12-18T16:38:29 IST" duration-ms="1325" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyLogout()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:37 IST" name="verifyLogout" finished-at="2026-12-17T16:14:38 IST" duration-ms="770" status="PASS">
+        <test-method signature="verifyLogout()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:29 IST" name="verifyLogout" finished-at="2026-12-18T16:38:30 IST" duration-ms="733" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLogout -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:38 IST" name="tearDown" finished-at="2026-12-17T16:14:38 IST" duration-ms="62" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:30 IST" name="tearDown" finished-at="2026-12-18T16:38:30 IST" duration-ms="84" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:38 IST" name="setup" finished-at="2026-12-17T16:14:40 IST" duration-ms="1961" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:30 IST" name="setup" finished-at="2026-12-18T16:38:31 IST" duration-ms="1176" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyValidLogin()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:40 IST" name="verifyValidLogin" finished-at="2026-12-17T16:14:40 IST" duration-ms="141" status="PASS">
+        <test-method signature="verifyValidLogin()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:31 IST" name="verifyValidLogin" finished-at="2026-12-18T16:38:31 IST" duration-ms="142" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyValidLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@1fa268de]" started-at="2026-12-17T16:14:40 IST" name="tearDown" finished-at="2026-12-17T16:14:40 IST" duration-ms="72" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.LoginTest@131774fe]" started-at="2026-12-18T16:38:31 IST" name="tearDown" finished-at="2026-12-18T16:38:31 IST" duration-ms="77" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- test.LoginTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      <class name="test.CartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:04 IST" name="setup" finished-at="2026-12-18T16:38:15 IST" duration-ms="11122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCartContents()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:15 IST" name="verifyCartContents" finished-at="2026-12-18T16:38:15 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartContents -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:15 IST" name="tearDown" finished-at="2026-12-18T16:38:15 IST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:15 IST" name="setup" finished-at="2026-12-18T16:38:16 IST" duration-ms="1323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductQuantity()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:16 IST" name="verifyProductQuantity" finished-at="2026-12-18T16:38:17 IST" duration-ms="231" status="FAIL">
+          <exception class="java.lang.IndexOutOfBoundsException">
+            <message>
+              <![CDATA[Index 0 out of bounds for length 0]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+at java.base/java.util.Objects.checkIndex(Objects.java:365)
+at java.base/java.util.ArrayList.get(ArrayList.java:428)
+at test.CartTest.verifyProductQuantity(CartTest.java:55)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IndexOutOfBoundsException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductQuantity -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:17 IST" name="tearDown" finished-at="2026-12-18T16:38:17 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:17 IST" name="setup" finished-at="2026-12-18T16:38:18 IST" duration-ms="1648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRemoveProduct()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:18 IST" name="verifyRemoveProduct" finished-at="2026-12-18T16:38:19 IST" duration-ms="810" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRemoveProduct -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.CartTest@1fa268de]" started-at="2026-12-18T16:38:19 IST" name="tearDown" finished-at="2026-12-18T16:38:19 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.CartTest -->
+    </test> <!-- Ecommerce Tests -->
+  </suite> <!-- Suite -->
 </testng-results>
