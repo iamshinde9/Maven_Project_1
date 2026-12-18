@@ -58,7 +58,7 @@ public class CartTest extends BaseTest {
 	// Verify Remove Product
 	@Test
 	public void verifyRemoveProduct() {
-
+//syso
 		LoginPage login = new LoginPage(driver);
 
 		login.login("standard_user", "secret_sauce");
